@@ -1,3 +1,2 @@
 #Welcome to the Info-Project wiki!#
-
-Something is going to be here soon..
+Привет, здесь будут цели проекта, самые актуальные идеи, и все самое важное!
