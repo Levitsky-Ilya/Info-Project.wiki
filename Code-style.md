@@ -193,7 +193,7 @@
 
 Вот:  
 
-    for (int i = 0; i < nTables); i++) {  
+    for (int i = 0; i < nTables; i++) {  
       :
     }
       
